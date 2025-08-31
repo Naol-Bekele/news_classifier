@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Results (keep directory but ignore CSV files)
+results/*.csv
+results/*.txt
+!results/.gitkeep
+
+# Data (keep directory but ignore files except articles.csv)
+data/*
+!data/.gitkeep
+!data/articles.csv
+
+# GitHub workflows (keep directory but ignore all except ci.yml)
+.github/workflows/*
+!.github/workflows/test.yml

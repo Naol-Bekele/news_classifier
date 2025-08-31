@@ -1,0 +1,3 @@
+# requirements.txt
+# This project uses only standard library modules
+# No external dependencies needed
